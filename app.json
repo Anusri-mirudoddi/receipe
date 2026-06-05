@@ -1,0 +1,12 @@
+{
+  "project_name": "Recipe Preparation Agent",
+  "problem_statement": "Problem Statement No. 16 - Recipe Preparation Agent",
+  "technology_used": [
+    "IBM watsonx.ai",
+    "IBM Granite",
+    "Prompt Lab",
+    "RAG",
+    "Vector Index"
+  ],
+  "description": "AI-powered recipe recommendation system using available ingredients."
+}
